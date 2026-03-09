@@ -1,0 +1,12 @@
+[2026-03-09 10:27:05] INFO  AUTO-TRAINER — Lightweight Cognitive AI System
+[2026-03-09 10:27:05] INFO  data=training_data_1M.txt  batch=500  dir=./cognitive_ai
+[2026-03-09 10:27:05] INFO  Data: training_data_1M.txt
+[2026-03-09 10:27:05] INFO  Counting lines…
+[2026-03-09 10:27:06] INFO  Total lines: 1,000,000
+[2026-03-09 10:27:06] INFO  Processing lines 0 → 1,000,000  (1,000,000 lines)
+[2026-03-09 10:27:06] INFO  Loading brain from: ./cognitive_ai
+[2026-03-09 10:27:06] INFO  Brain ready.
+[2026-03-09 10:27:06] INFO  ============================================================
+[2026-03-09 10:27:06] INFO  TRAINING STARTED
+[2026-03-09 10:27:06] INFO  ============================================================
+[2026-03-09 11:43:36] WARN  Interrupted by user. Progress saved — run again to resume.
