@@ -1,12 +1,325 @@
-[2026-03-09 10:27:05] INFO  AUTO-TRAINER — Lightweight Cognitive AI System
-[2026-03-09 10:27:05] INFO  data=training_data_1M.txt  batch=500  dir=./cognitive_ai
-[2026-03-09 10:27:05] INFO  Data: training_data_1M.txt
-[2026-03-09 10:27:05] INFO  Counting lines…
-[2026-03-09 10:27:06] INFO  Total lines: 1,000,000
-[2026-03-09 10:27:06] INFO  Processing lines 0 → 1,000,000  (1,000,000 lines)
-[2026-03-09 10:27:06] INFO  Loading brain from: ./cognitive_ai
-[2026-03-09 10:27:06] INFO  Brain ready.
-[2026-03-09 10:27:06] INFO  ============================================================
-[2026-03-09 10:27:06] INFO  TRAINING STARTED
-[2026-03-09 10:27:06] INFO  ============================================================
-[2026-03-09 11:43:36] WARN  Interrupted by user. Progress saved — run again to resume.
+[2026-03-09 19:05:55] INFO  AUTO-TRAINER FAST MODE — Lightweight Cognitive AI System
+[2026-03-09 19:05:55] INFO  data=training_data_1M.txt  batch=1000  dir=./ai
+[2026-03-09 19:05:55] INFO  Data: training_data_1M.txt
+[2026-03-09 19:05:55] INFO  Counting lines…
+[2026-03-09 19:05:55] INFO  Total lines: 1,000,000
+[2026-03-09 19:05:55] INFO  Processing lines 0 → 10,000  (10,000 lines)
+[2026-03-09 19:05:55] INFO  Loading brain from: ./ai
+[2026-03-09 19:05:55] INFO  Brain ready.
+[2026-03-09 19:05:55] INFO  ============================================================
+[2026-03-09 19:05:55] INFO  TRAINING STARTED (FAST MODE – inference disabled)
+[2026-03-09 19:05:55] INFO  ============================================================
+[2026-03-09 19:05:55] INFO  ============================================================
+[2026-03-09 19:05:55] INFO  TRAINING COMPLETE
+[2026-03-09 19:05:55] INFO    Lines processed : 10,000
+[2026-03-09 19:05:55] INFO    Facts added     : 0 (including 0 inferred)
+[2026-03-09 19:05:55] INFO    Errors          : 10000
+[2026-03-09 19:05:55] INFO    Time elapsed    : 00s
+[2026-03-09 19:05:55] INFO    Average rate    : 507380 lines/sec
+[2026-03-09 19:05:55] INFO  ============================================================
+[2026-03-09 19:05:55] INFO  Paused at line 10,000. Run again to continue.
+[2026-03-09 19:09:33] INFO  AUTO-TRAINER FAST MODE — Lightweight Cognitive AI System
+[2026-03-09 19:09:33] INFO  data=training_data_1M.txt  batch=1000  dir=./ai
+[2026-03-09 19:09:33] INFO  Data: training_data_1M.txt
+[2026-03-09 19:09:33] INFO  Counting lines…
+[2026-03-09 19:09:33] INFO  Total lines: 1,000,000
+[2026-03-09 19:09:33] INFO  Processing lines 10,000 → 20,000  (10,000 lines)
+[2026-03-09 19:09:33] INFO  Loading brain from: ./ai
+[2026-03-09 19:09:33] INFO  Brain ready.
+[2026-03-09 19:09:33] INFO  ============================================================
+[2026-03-09 19:09:33] INFO  TRAINING STARTED (FAST MODE – inference disabled)
+[2026-03-09 19:09:33] INFO  ============================================================
+[2026-03-09 19:57:46] INFO  ============================================================
+[2026-03-09 19:57:46] INFO  TRAINING COMPLETE
+[2026-03-09 19:57:46] INFO    Lines processed : 10,000
+[2026-03-09 19:57:46] INFO    Facts added     : 5,782 (including 0 inferred)
+[2026-03-09 19:57:46] INFO    Errors          : 10000
+[2026-03-09 19:57:46] INFO    Time elapsed    : 48m 12s
+[2026-03-09 19:57:46] INFO    Average rate    : 3 lines/sec
+[2026-03-09 19:57:46] INFO  ============================================================
+[2026-03-09 19:57:46] INFO  Paused at line 20,000. Run again to continue.
+[2026-03-09 22:04:41] INFO  AUTO-TRAINER FAST MODE — Lightweight Cognitive AI System
+[2026-03-09 22:04:41] INFO  data=training_data_1M.txt  batch=2000  dir=./cognitive_ai
+[2026-03-09 22:04:41] INFO  Data: training_data_1M.txt
+[2026-03-09 22:04:41] INFO  Counting lines…
+[2026-03-09 22:04:41] INFO  Total lines: 1,000,000
+[2026-03-09 22:04:41] INFO  Processing lines 20,000 → 1,000,000  (980,000 lines)
+[2026-03-09 22:04:41] INFO  Loading brain from: ./cognitive_ai
+[2026-03-09 22:04:41] ERROR Fatal: cognitive_ai not found at: C:\Users\Virus\Documents\github\cognitive_ai\cognitive_ai
+[2026-03-09 22:04:41] ERROR Traceback (most recent call last):
+  File "C:\Users\Virus\Documents\github\cognitive_ai\auto_train.py", line 279, in <module>
+    train(args, log)
+    ~~~~~^^^^^^^^^^^
+  File "C:\Users\Virus\Documents\github\cognitive_ai\auto_train.py", line 160, in train
+    brain = load_brain(args.cognitive_dir)
+  File "C:\Users\Virus\Documents\github\cognitive_ai\auto_train.py", line 89, in load_brain
+    raise FileNotFoundError(f"cognitive_ai not found at: {cog}")
+FileNotFoundError: cognitive_ai not found at: C:\Users\Virus\Documents\github\cognitive_ai\cognitive_ai
+
+[2026-03-09 22:09:04] INFO  AUTO-TRAINER FAST MODE — Lightweight Cognitive AI System
+[2026-03-09 22:09:04] INFO  data=training_data_1M.txt  batch=2000  dir=./ai
+[2026-03-09 22:09:04] INFO  Data: training_data_1M.txt
+[2026-03-09 22:09:04] INFO  Counting lines…
+[2026-03-09 22:09:04] INFO  Total lines: 1,000,000
+[2026-03-09 22:09:04] INFO  Processing lines 20,000 → 1,000,000  (980,000 lines)
+[2026-03-09 22:09:04] INFO  Loading brain from: ./ai
+[2026-03-09 22:09:04] INFO  Brain ready.
+[2026-03-09 22:09:04] INFO  ============================================================
+[2026-03-09 22:09:04] INFO  TRAINING STARTED (FAST MODE – inference disabled)
+[2026-03-09 22:09:04] INFO  ============================================================
+[2026-03-09 22:12:23] WARN  Interrupted by user. Progress saved — run again to resume.
+[2026-03-09 22:16:27] INFO  AUTO-TRAINER FAST MODE — Lightweight Cognitive AI System
+[2026-03-09 22:16:27] INFO  data=training_data_1M.txt  batch=1000  dir=./ai
+[2026-03-09 22:16:27] INFO  Data: training_data_1M.txt
+[2026-03-09 22:16:27] INFO  Counting lines…
+[2026-03-09 22:16:27] INFO  Total lines: 1,000,000
+[2026-03-09 22:16:27] INFO  Processing lines 20,000 → 30,000  (10,000 lines)
+[2026-03-09 22:16:27] INFO  Loading brain from: ./ai
+[2026-03-09 22:16:27] INFO  Brain ready.
+[2026-03-09 22:16:27] INFO  ============================================================
+[2026-03-09 22:16:27] INFO  TRAINING STARTED (FAST MODE – inference disabled)
+[2026-03-09 22:16:27] INFO  ============================================================
+[2026-03-09 22:41:37] INFO  ============================================================
+[2026-03-09 22:41:37] INFO  TRAINING COMPLETE
+[2026-03-09 22:41:37] INFO    Lines processed : 10,000
+[2026-03-09 22:41:37] INFO    Facts added     : 13,757 (including 0 inferred)
+[2026-03-09 22:41:37] INFO    Errors          : 10003
+[2026-03-09 22:41:37] INFO    Time elapsed    : 25m 09s
+[2026-03-09 22:41:37] INFO    Average rate    : 7 lines/sec
+[2026-03-09 22:41:37] INFO  ============================================================
+[2026-03-09 22:41:37] INFO  Paused at line 30,000. Run again to continue.
+[2026-03-09 23:00:19] INFO  AUTO-TRAINER FAST MODE — Lightweight Cognitive AI System
+[2026-03-09 23:00:19] INFO  data=training_data_1M.txt  batch=1000  dir=./ai
+[2026-03-09 23:00:19] INFO  Data: training_data_1M.txt
+[2026-03-09 23:00:19] INFO  Counting lines…
+[2026-03-09 23:00:20] INFO  Total lines: 1,000,000
+[2026-03-09 23:00:20] INFO  Processing lines 30,000 → 40,000  (10,000 lines)
+[2026-03-09 23:00:20] INFO  Loading brain from: ./ai
+[2026-03-09 23:00:25] INFO  Brain ready.
+[2026-03-09 23:00:25] INFO  ============================================================
+[2026-03-09 23:00:25] INFO  TRAINING STARTED (FAST MODE – inference disabled)
+[2026-03-09 23:00:25] INFO  ============================================================
+[2026-03-09 23:00:28] INFO  ============================================================
+[2026-03-09 23:00:28] INFO  TRAINING COMPLETE
+[2026-03-09 23:00:28] INFO    Lines processed : 10,000
+[2026-03-09 23:00:28] INFO    Facts added     : 13,757 (including 0 inferred)
+[2026-03-09 23:00:28] INFO    Errors          : 20003
+[2026-03-09 23:00:28] INFO    Time elapsed    : 02s
+[2026-03-09 23:00:28] INFO    Average rate    : 3795 lines/sec
+[2026-03-09 23:00:28] INFO  ============================================================
+[2026-03-09 23:00:28] INFO  Paused at line 40,000. Run again to continue.
+[2026-03-09 23:17:18] INFO  AUTO-TRAINER FAST MODE — Lightweight Cognitive AI System
+[2026-03-09 23:17:18] INFO  data=wikidata_training.txt  batch=2000  dir=./ai
+[2026-03-09 23:17:18] ERROR Data file not found: wikidata_training.txt
+[2026-03-09 23:17:18] INFO  Generate it first:  python generate_training_data.py
+[2026-03-10 01:27:14] INFO  AUTO-TRAINER FAST MODE — Lightweight Cognitive AI System
+[2026-03-10 01:27:14] INFO  data=dbpedia_training.txt  batch=2000  dir=cognitive_ai
+[2026-03-10 01:27:14] INFO  Data: dbpedia_training.txt
+[2026-03-10 01:27:14] INFO  Counting lines…
+[2026-03-10 01:27:14] INFO  Total lines: 15,035
+[2026-03-10 01:27:14] INFO  Processing lines 40,000 → 15,035  (-24,965 lines)
+[2026-03-10 01:27:14] INFO  Nothing to do — all lines already processed.
+[2026-03-10 01:29:11] INFO  AUTO-TRAINER FAST MODE — Lightweight Cognitive AI System
+[2026-03-10 01:29:11] INFO  data=dbpedia_training.txt  batch=2000  dir=./ai
+[2026-03-10 01:29:11] INFO  Data: dbpedia_training.txt
+[2026-03-10 01:29:11] INFO  Counting lines…
+[2026-03-10 01:29:11] INFO  Total lines: 15,035
+[2026-03-10 01:29:11] INFO  Processing lines 0 → 15,035  (15,035 lines)
+[2026-03-10 01:29:11] INFO  Loading brain from: ./ai
+[2026-03-10 01:29:16] INFO  Brain ready.
+[2026-03-10 01:29:16] INFO  ============================================================
+[2026-03-10 01:29:16] INFO  TRAINING STARTED (FAST MODE – inference disabled)
+[2026-03-10 01:29:16] INFO  ============================================================
+[2026-03-10 01:30:28] INFO  ============================================================
+[2026-03-10 01:30:28] INFO  TRAINING COMPLETE
+[2026-03-10 01:30:28] INFO    Lines processed : 15,035
+[2026-03-10 01:30:28] INFO    Facts added     : 3,061 (including 0 inferred)
+[2026-03-10 01:30:28] INFO    Errors          : 0
+[2026-03-10 01:30:28] INFO    Time elapsed    : 01m 12s
+[2026-03-10 01:30:28] INFO    Average rate    : 208 lines/sec
+[2026-03-10 01:30:28] INFO  ============================================================
+[2026-03-10 01:30:28] INFO  All lines processed! Training dataset complete.
+[2026-03-10 01:44:45] INFO  AUTO-TRAINER FAST MODE — Lightweight Cognitive AI System
+[2026-03-10 01:44:45] INFO  data=dbpedia_training.txt  batch=2000  dir=./ai
+[2026-03-10 01:44:45] INFO  Data: dbpedia_training.txt
+[2026-03-10 01:44:45] INFO  Counting lines…
+[2026-03-10 01:44:45] INFO  Total lines: 15,035
+[2026-03-10 01:44:45] INFO  Processing lines 0 → 15,035  (15,035 lines)
+[2026-03-10 01:44:45] INFO  Loading brain from: ./ai
+[2026-03-10 01:44:49] INFO  Brain ready.
+[2026-03-10 01:44:49] INFO  ============================================================
+[2026-03-10 01:44:49] INFO  TRAINING STARTED (FAST MODE – inference disabled)
+[2026-03-10 01:44:49] INFO  ============================================================
+[2026-03-10 01:45:57] INFO  ============================================================
+[2026-03-10 01:45:57] INFO  TRAINING COMPLETE
+[2026-03-10 01:45:57] INFO    Lines processed : 15,035
+[2026-03-10 01:45:57] INFO    Facts added     : 6,122 (including 0 inferred)
+[2026-03-10 01:45:57] INFO    Errors          : 0
+[2026-03-10 01:45:57] INFO    Time elapsed    : 01m 07s
+[2026-03-10 01:45:57] INFO    Average rate    : 222 lines/sec
+[2026-03-10 01:45:57] INFO  ============================================================
+[2026-03-10 01:45:57] INFO  All lines processed! Training dataset complete.
+[2026-03-10 01:49:46] INFO  AUTO-TRAINER FAST MODE — Lightweight Cognitive AI System
+[2026-03-10 01:49:46] INFO  data=dbpedia_training.txt  batch=2000  dir=./ai
+[2026-03-10 01:49:46] INFO  Data: dbpedia_training.txt
+[2026-03-10 01:49:46] INFO  Counting lines…
+[2026-03-10 01:49:46] INFO  Total lines: 15,035
+[2026-03-10 01:49:46] INFO  Processing lines 15,035 → 15,035  (0 lines)
+[2026-03-10 01:49:46] INFO  Nothing to do — all lines already processed.
+[2026-03-10 04:18:16] INFO  AUTO-TRAINER FAST MODE — Lightweight Cognitive AI System
+[2026-03-10 04:18:16] INFO  data=dbpedia_training.txt  batch=2000  dir=./ai
+[2026-03-10 04:18:16] INFO  Data: dbpedia_training.txt
+[2026-03-10 04:18:16] INFO  Counting lines…
+[2026-03-10 04:18:16] INFO  Total lines: 15,035
+[2026-03-10 04:18:16] INFO  Processing lines 0 → 15,035  (15,035 lines)
+[2026-03-10 04:18:16] INFO  Loading brain from: ./ai
+[2026-03-10 04:18:21] INFO  Brain ready.
+[2026-03-10 04:18:21] INFO  ============================================================
+[2026-03-10 04:18:21] INFO  TRAINING STARTED (FAST MODE – inference disabled)
+[2026-03-10 04:18:21] INFO  ============================================================
+[2026-03-10 04:19:45] INFO  ============================================================
+[2026-03-10 04:19:45] INFO  TRAINING COMPLETE
+[2026-03-10 04:19:45] INFO    Lines processed : 15,035
+[2026-03-10 04:19:45] INFO    Facts added     : 3,061 (including 0 inferred)
+[2026-03-10 04:19:45] INFO    Errors          : 0
+[2026-03-10 04:19:45] INFO    Time elapsed    : 01m 23s
+[2026-03-10 04:19:45] INFO    Average rate    : 179 lines/sec
+[2026-03-10 04:19:45] INFO  ============================================================
+[2026-03-10 04:19:45] INFO  All lines processed! Training dataset complete.
+[2026-03-10 04:43:49] INFO  AUTO-TRAINER FAST MODE — Lightweight Cognitive AI System
+[2026-03-10 04:43:49] INFO  data=dbpedia_training.txt  batch=2000  dir=./ai
+[2026-03-10 04:43:49] INFO  Data: dbpedia_training.txt
+[2026-03-10 04:43:49] INFO  Counting lines…
+[2026-03-10 04:43:49] INFO  Total lines: 15,035
+[2026-03-10 04:43:49] INFO  Processing lines 0 → 15,035  (15,035 lines)
+[2026-03-10 04:43:49] INFO  Loading brain from: ./ai
+[2026-03-10 04:43:56] INFO  Brain ready.
+[2026-03-10 04:43:56] INFO  ============================================================
+[2026-03-10 04:43:56] INFO  TRAINING STARTED (FAST MODE – inference disabled)
+[2026-03-10 04:43:56] INFO  ============================================================
+[2026-03-10 04:46:02] INFO  ============================================================
+[2026-03-10 04:46:02] INFO  TRAINING COMPLETE
+[2026-03-10 04:46:02] INFO    Lines processed : 15,035
+[2026-03-10 04:46:02] INFO    Facts added     : 6,122 (including 0 inferred)
+[2026-03-10 04:46:02] INFO    Errors          : 0
+[2026-03-10 04:46:02] INFO    Time elapsed    : 02m 06s
+[2026-03-10 04:46:02] INFO    Average rate    : 119 lines/sec
+[2026-03-10 04:46:02] INFO  ============================================================
+[2026-03-10 04:46:02] INFO  All lines processed! Training dataset complete.
+[2026-03-10 09:56:17] INFO  AUTO-TRAINER FAST MODE — Lightweight Cognitive AI System
+[2026-03-10 09:56:17] INFO  data=curated_facts.txt  batch=500  dir=./ai
+[2026-03-10 09:56:17] INFO  Data: curated_facts.txt
+[2026-03-10 09:56:17] INFO  Counting lines…
+[2026-03-10 09:56:17] INFO  Total lines: 213
+[2026-03-10 09:56:17] INFO  Processing lines 0 → 213  (213 lines)
+[2026-03-10 09:56:17] INFO  Loading brain from: ./ai
+[2026-03-10 09:56:35] INFO  Brain ready.
+[2026-03-10 09:56:35] INFO  ============================================================
+[2026-03-10 09:56:35] INFO  TRAINING STARTED (FAST MODE – inference disabled)
+[2026-03-10 09:56:35] INFO  ============================================================
+[2026-03-10 09:56:40] INFO  ============================================================
+[2026-03-10 09:56:40] INFO  TRAINING COMPLETE
+[2026-03-10 09:56:40] INFO    Lines processed : 213
+[2026-03-10 09:56:40] INFO    Facts added     : 6,293 (including 0 inferred)
+[2026-03-10 09:56:40] INFO    Errors          : 0
+[2026-03-10 09:56:40] INFO    Time elapsed    : 04s
+[2026-03-10 09:56:40] INFO    Average rate    : 43 lines/sec
+[2026-03-10 09:56:40] INFO  ============================================================
+[2026-03-10 09:56:40] INFO  All lines processed! Training dataset complete.
+[2026-03-10 10:00:12] INFO  AUTO-TRAINER FAST MODE — Lightweight Cognitive AI System
+[2026-03-10 10:00:12] INFO  data=curated_facts.txt  batch=500  dir=./ai
+[2026-03-10 10:00:12] INFO  Data: curated_facts.txt
+[2026-03-10 10:00:12] INFO  Counting lines…
+[2026-03-10 10:00:12] INFO  Total lines: 213
+[2026-03-10 10:00:12] INFO  Processing lines 0 → 213  (213 lines)
+[2026-03-10 10:00:12] INFO  Loading brain from: ./ai
+[2026-03-10 10:00:16] INFO  Brain ready.
+[2026-03-10 10:00:16] INFO  ============================================================
+[2026-03-10 10:00:16] INFO  TRAINING STARTED (FAST MODE – inference disabled)
+[2026-03-10 10:00:16] INFO  ============================================================
+[2026-03-10 10:00:16] INFO  ============================================================
+[2026-03-10 10:00:16] INFO  TRAINING COMPLETE
+[2026-03-10 10:00:16] INFO    Lines processed : 213
+[2026-03-10 10:00:16] INFO    Facts added     : 6,464 (including 0 inferred)
+[2026-03-10 10:00:16] INFO    Errors          : 0
+[2026-03-10 10:00:16] INFO    Time elapsed    : 00s
+[2026-03-10 10:00:16] INFO    Average rate    : 581 lines/sec
+[2026-03-10 10:00:16] INFO  ============================================================
+[2026-03-10 10:00:16] INFO  All lines processed! Training dataset complete.
+[2026-04-29 00:21:34] INFO  AUTO-TRAINER FAST MODE — Lightweight Cognitive AI System
+[2026-04-29 00:21:34] INFO  data=training_data_1M.txt  batch=2000  dir=./ai
+[2026-04-29 00:21:34] INFO  Data: training_data_1M.txt
+[2026-04-29 00:21:34] INFO  Counting lines…
+[2026-04-29 00:21:34] INFO  Total lines: 1,000,000
+[2026-04-29 00:21:34] INFO  Processing lines 213 → 1,000,000  (999,787 lines)
+[2026-04-29 00:21:34] INFO  Loading brain from: ./ai
+[2026-04-29 00:22:21] INFO  Brain ready.
+[2026-04-29 00:22:21] INFO  ============================================================
+[2026-04-29 00:22:21] INFO  TRAINING STARTED (FAST MODE – inference disabled)
+[2026-04-29 00:22:21] INFO  ============================================================
+[2026-04-29 00:33:03] INFO  Checkpoint @ line 364,213  facts:294,138
+[2026-04-29 00:45:45] INFO  Checkpoint @ line 764,213  facts:610,845
+[2026-04-29 00:51:36] ERROR Fatal: maximum recursion depth exceeded
+[2026-04-29 00:51:36] ERROR Traceback (most recent call last):
+  File "C:\Users\Virus\Documents\github\cognitive_ai\auto_train.py", line 270, in <module>
+    train(args, log)
+    ~~~~~^^^^^^^^^^^
+  File "C:\Users\Virus\Documents\github\cognitive_ai\auto_train.py", line 237, in train
+    inferred_count = run_final_inference(brain)
+  File "C:\Users\Virus\Documents\github\cognitive_ai\auto_train.py", line 100, in run_final_inference
+    inferred = brain.reasoner.infer_new_facts()
+  File "C:\Users\Virus\Documents\github\cognitive_ai\ai\core\reasoning_engine.py", line 55, in infer_new_facts
+    if self.get_property(node_name, rel.predicate) is not None:
+       ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Virus\Documents\github\cognitive_ai\ai\core\reasoning_engine.py", line 35, in get_property
+    parent_val = self.get_property(parent, predicate)
+  File "C:\Users\Virus\Documents\github\cognitive_ai\ai\core\reasoning_engine.py", line 35, in get_property
+    parent_val = self.get_property(parent, predicate)
+  File "C:\Users\Virus\Documents\github\cognitive_ai\ai\core\reasoning_engine.py", line 35, in get_property
+    parent_val = self.get_property(parent, predicate)
+  [Previous line repeated 989 more times]
+  File "C:\Users\Virus\Documents\github\cognitive_ai\ai\core\reasoning_engine.py", line 32, in get_property
+    parents = self.get_all_parent_classes(subject)
+  File "C:\Users\Virus\Documents\github\cognitive_ai\ai\core\reasoning_engine.py", line 18, in get_all_parent_classes
+    parents.update(self.get_all_parent_classes(rel.object, visited))
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Virus\Documents\github\cognitive_ai\ai\core\reasoning_engine.py", line 18, in get_all_parent_classes
+    parents.update(self.get_all_parent_classes(rel.object, visited))
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Virus\Documents\github\cognitive_ai\ai\core\reasoning_engine.py", line 15, in get_all_parent_classes
+    for rel in self.kg.get_relationships(node_name, "type"):
+               ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+RecursionError: maximum recursion depth exceeded
+
+[2026-04-29 00:53:19] INFO  AUTO-TRAINER FAST MODE — Lightweight Cognitive AI System
+[2026-04-29 00:53:19] INFO  data=training_data_1M.txt  batch=2000  dir=./ai
+[2026-04-29 00:53:19] INFO  Data: training_data_1M.txt
+[2026-04-29 00:53:19] INFO  Counting lines…
+[2026-04-29 00:53:20] INFO  Total lines: 1,000,000
+[2026-04-29 00:53:20] INFO  Processing lines 764,213 → 1,000,000  (235,787 lines)
+[2026-04-29 00:53:20] INFO  Loading brain from: ./ai
+[2026-04-29 00:53:40] INFO  Brain ready.
+[2026-04-29 00:53:40] INFO  ============================================================
+[2026-04-29 00:53:40] INFO  TRAINING STARTED (FAST MODE – inference disabled)
+[2026-04-29 00:53:40] INFO  ============================================================
+[2026-04-29 02:37:18] INFO  ============================================================
+[2026-04-29 02:37:18] INFO  TRAINING COMPLETE
+[2026-04-29 02:37:18] INFO    Lines processed : 235,787
+[2026-04-29 02:37:18] INFO    Facts added     : 797,459 (including 0 inferred)
+[2026-04-29 02:37:18] INFO    Errors          : 752
+[2026-04-29 02:37:18] INFO    Time elapsed    : 01h 43m
+[2026-04-29 02:37:18] INFO    Average rate    : 38 lines/sec
+[2026-04-29 02:37:18] INFO  ============================================================
+[2026-04-29 02:37:18] INFO  All lines processed! Training dataset complete.
+[2026-06-28 08:02:37] INFO  AUTO-TRAINER FAST MODE — Lightweight Cognitive AI System
+[2026-06-28 08:02:37] INFO  data=training_data_1M.txt  batch=2000  dir=./ai
+[2026-06-28 08:02:37] ERROR Data file not found: training_data_1M.txt
+[2026-06-28 08:02:37] INFO  Generate it first:  python generate_training_data.py
+[2026-06-28 08:25:45] INFO  AUTO-TRAINER FAST MODE — Lightweight Cognitive AI System
+[2026-06-28 08:25:45] INFO  data=training_data_1M.txt  batch=2000  dir=./ai
+[2026-06-28 08:25:45] ERROR Data file not found: training_data_1M.txt
+[2026-06-28 08:25:45] INFO  Generate it first:  python generate_training_data.py
+[2026-06-28 08:26:15] INFO  AUTO-TRAINER FAST MODE — Lightweight Cognitive AI System
+[2026-06-28 08:26:15] INFO  data=training_data_1M.txt  batch=2000  dir=./ai
+[2026-06-28 08:26:15] ERROR Data file not found: training_data_1M.txt
+[2026-06-28 08:26:15] INFO  Generate it first:  python generate_training_data.py
