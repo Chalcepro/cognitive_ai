@@ -1,0 +1,213 @@
+a dog is an animal
+a cat is an animal
+a bird is an animal
+a fish is an animal
+a penguin is a bird
+a sparrow is a bird
+an eagle is a bird
+an ostrich is a bird
+a penguin cannot fly
+an ostrich cannot fly
+a dog can bark
+a cat can meow
+a bird can fly
+a fish can swim
+a dog has fur
+a cat has fur
+a bird has feathers
+a fish has scales
+a penguin has feathers
+a car is a vehicle
+a truck is a vehicle
+a bus is a vehicle
+a bicycle is a vehicle
+a motorcycle is a vehicle
+an airplane is a vehicle
+a boat is a vehicle
+a car has wheels
+a bicycle has wheels
+a car has an engine
+a bicycle does not have an engine
+a tree is a plant
+a flower is a plant
+a rose is a flower
+a daisy is a flower
+a tree has leaves
+a tree has roots
+a flower has petals
+a dog lives in a house
+a cat lives in a house
+a bird lives in a nest
+a fish lives in water
+a penguin lives in antarctica
+a lion lives in the savanna
+a tiger lives in the jungle
+a whale lives in the ocean
+a shark lives in the ocean
+a cow lives on a farm
+a pig lives on a farm
+a chicken lives on a farm
+fire is hot
+ice is cold
+water is wet
+fire causes heat
+rain causes wetness
+wind causes movement
+the sun is hot
+the moon is cold
+day is light
+night is dark
+a computer is a machine
+a phone is a device
+a book is for reading
+a pen is for writing
+a knife is for cutting
+a hammer is for building
+wood is made from trees
+paper is made from wood
+glass is made from sand
+metal is strong
+plastic is light
+gold is valuable
+silver is shiny
+a doctor helps people
+a nurse helps people
+a teacher teaches
+a student learns
+a farmer grows food
+a chef cooks food
+a driver drives a car
+a pilot flies a plane
+a sailor sails a boat
+a soldier fights
+a police officer protects
+a firefighter puts out fires
+a president leads a country
+a king rules a kingdom
+a queen rules a kingdom
+Abraham Lincoln was a president
+George Washington was a president
+France is a country
+Germany is a country
+Japan is a country
+China is a country
+India is a country
+Brazil is a country
+Canada is a country
+Mexico is a country
+Australia is a country
+Russia is a country
+London is a city
+Paris is a city
+Tokyo is a city
+Beijing is a city
+New York is a city
+Los Angeles is a city
+Chicago is a city
+a dog is a mammal
+a cat is a mammal
+a cow is a mammal
+a pig is a mammal
+a horse is a mammal
+a whale is a mammal
+a dolphin is a mammal
+a bat is a mammal
+a human is a mammal
+a human has two legs
+a human has two arms
+a human has a head
+a human has a brain
+a human can think
+a human can speak
+a human can walk
+a human can run
+a bird has two wings
+a bird has a beak
+a bird has feathers
+a fish has gills
+a fish has fins
+a fish has scales
+a reptile has scales
+a snake is a reptile
+a lizard is a reptile
+a turtle is a reptile
+a crocodile is a reptile
+an insect has six legs
+a spider has eight legs
+a bee is an insect
+an ant is an insect
+a butterfly is an insect
+a spider is an arachnid
+a scorpion is an arachnid
+a fruit is a food
+a vegetable is a food
+an apple is a fruit
+a banana is a fruit
+an orange is a fruit
+a strawberry is a fruit
+a carrot is a vegetable
+a potato is a vegetable
+a tomato is a fruit
+bread is made from flour
+cheese is made from milk
+yogurt is made from milk
+butter is made from milk
+ice cream is made from milk
+chocolate is made from cocoa
+coffee is a drink
+tea is a drink
+juice is a drink
+water is a drink
+milk is a drink
+a mountain is high
+a valley is low
+an ocean is large
+a lake is smaller than an ocean
+a river flows
+a hill is smaller than a mountain
+a cloud is in the sky
+rain comes from clouds
+snow is cold
+wind is moving air
+the sun rises in the east
+the sun sets in the west
+the moon orbits Earth
+Earth orbits the sun
+stars are in the sky at night
+a planet orbits a star
+a car is faster than a bicycle
+a plane is faster than a car
+a cheetah is fast
+a snail is slow
+an elephant is large
+a mouse is small
+a whale is huge
+a bacterium is microscopic
+a diamond is hard
+a feather is soft
+rock is hard
+pillow is soft
+a knife is sharp
+a ball is round
+a box is square
+a circle is round
+a square has four sides
+a triangle has three sides
+a rectangle has four sides
+a cube is three-dimensional
+a sphere is round
+a day has 24 hours
+an hour has 60 minutes
+a minute has 60 seconds
+a week has 7 days
+a month has 30 or 31 days
+a year has 365 days
+a leap year has 366 days
+spring is a season
+summer is a season
+autumn is a season
+winter is a season
+spring comes after winter
+summer comes after spring
+autumn comes after summer
+winter comes after autumn

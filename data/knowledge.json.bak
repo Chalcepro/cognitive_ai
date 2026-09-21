@@ -1,0 +1,2482 @@
+{
+  "nodes": {
+    "a dog": {
+      "type": "entity",
+      "properties": {}
+    },
+    "animal": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a cat": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a bird": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a fish": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a penguin": {
+      "type": "entity",
+      "properties": {}
+    },
+    "bird": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a sparrow": {
+      "type": "entity",
+      "properties": {}
+    },
+    "an eagle": {
+      "type": "entity",
+      "properties": {}
+    },
+    "an ostrich": {
+      "type": "entity",
+      "properties": {}
+    },
+    "fur": {
+      "type": "entity",
+      "properties": {}
+    },
+    "feathers": {
+      "type": "entity",
+      "properties": {}
+    },
+    "scales": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a car": {
+      "type": "entity",
+      "properties": {}
+    },
+    "vehicle": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a truck": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a bus": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a bicycle": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a motorcycle": {
+      "type": "entity",
+      "properties": {}
+    },
+    "an airplane": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a boat": {
+      "type": "entity",
+      "properties": {}
+    },
+    "wheels": {
+      "type": "entity",
+      "properties": {}
+    },
+    "an engine": {
+      "type": "entity",
+      "properties": {}
+    },
+    "bicycle": {
+      "type": "entity",
+      "properties": {}
+    },
+    "engine": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a tree": {
+      "type": "entity",
+      "properties": {}
+    },
+    "plant": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a flower": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a rose": {
+      "type": "entity",
+      "properties": {}
+    },
+    "flower": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a daisy": {
+      "type": "entity",
+      "properties": {}
+    },
+    "leaves": {
+      "type": "entity",
+      "properties": {}
+    },
+    "roots": {
+      "type": "entity",
+      "properties": {}
+    },
+    "petals": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a house": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a nest": {
+      "type": "entity",
+      "properties": {}
+    },
+    "water": {
+      "type": "entity",
+      "properties": {}
+    },
+    "antarctica": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a lion": {
+      "type": "entity",
+      "properties": {}
+    },
+    "the savanna": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a tiger": {
+      "type": "entity",
+      "properties": {}
+    },
+    "the jungle": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a whale": {
+      "type": "entity",
+      "properties": {}
+    },
+    "the ocean": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a shark": {
+      "type": "entity",
+      "properties": {}
+    },
+    "cow": {
+      "type": "entity",
+      "properties": {}
+    },
+    "on": {
+      "type": "entity",
+      "properties": {}
+    },
+    "pig": {
+      "type": "entity",
+      "properties": {}
+    },
+    "chicken": {
+      "type": "entity",
+      "properties": {}
+    },
+    "fire": {
+      "type": "entity",
+      "properties": {}
+    },
+    "heat": {
+      "type": "entity",
+      "properties": {}
+    },
+    "rain": {
+      "type": "entity",
+      "properties": {}
+    },
+    "wetness": {
+      "type": "entity",
+      "properties": {}
+    },
+    "wind": {
+      "type": "entity",
+      "properties": {}
+    },
+    "movement": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a computer": {
+      "type": "entity",
+      "properties": {}
+    },
+    "machine": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a phone": {
+      "type": "entity",
+      "properties": {}
+    },
+    "device": {
+      "type": "entity",
+      "properties": {}
+    },
+    "wood": {
+      "type": "entity",
+      "properties": {}
+    },
+    "from": {
+      "type": "entity",
+      "properties": {}
+    },
+    "paper": {
+      "type": "entity",
+      "properties": {}
+    },
+    "glass": {
+      "type": "entity",
+      "properties": {}
+    },
+    "doctor": {
+      "type": "entity",
+      "properties": {}
+    },
+    "people": {
+      "type": "entity",
+      "properties": {}
+    },
+    "nurse": {
+      "type": "entity",
+      "properties": {}
+    },
+    "farmer": {
+      "type": "entity",
+      "properties": {}
+    },
+    "food": {
+      "type": "entity",
+      "properties": {}
+    },
+    "chef": {
+      "type": "entity",
+      "properties": {}
+    },
+    "driver": {
+      "type": "entity",
+      "properties": {}
+    },
+    "car": {
+      "type": "entity",
+      "properties": {}
+    },
+    "pilot": {
+      "type": "entity",
+      "properties": {}
+    },
+    "plane": {
+      "type": "entity",
+      "properties": {}
+    },
+    "firefighter": {
+      "type": "entity",
+      "properties": {}
+    },
+    "president": {
+      "type": "entity",
+      "properties": {}
+    },
+    "country": {
+      "type": "entity",
+      "properties": {}
+    },
+    "king": {
+      "type": "entity",
+      "properties": {}
+    },
+    "kingdom": {
+      "type": "entity",
+      "properties": {}
+    },
+    "queen": {
+      "type": "entity",
+      "properties": {}
+    },
+    "france": {
+      "type": "entity",
+      "properties": {}
+    },
+    "germany": {
+      "type": "entity",
+      "properties": {}
+    },
+    "japan": {
+      "type": "entity",
+      "properties": {}
+    },
+    "china": {
+      "type": "entity",
+      "properties": {}
+    },
+    "india": {
+      "type": "entity",
+      "properties": {}
+    },
+    "brazil": {
+      "type": "entity",
+      "properties": {}
+    },
+    "canada": {
+      "type": "entity",
+      "properties": {}
+    },
+    "mexico": {
+      "type": "entity",
+      "properties": {}
+    },
+    "australia": {
+      "type": "entity",
+      "properties": {}
+    },
+    "russia": {
+      "type": "entity",
+      "properties": {}
+    },
+    "london": {
+      "type": "entity",
+      "properties": {}
+    },
+    "city": {
+      "type": "entity",
+      "properties": {}
+    },
+    "paris": {
+      "type": "entity",
+      "properties": {}
+    },
+    "tokyo": {
+      "type": "entity",
+      "properties": {}
+    },
+    "beijing": {
+      "type": "entity",
+      "properties": {}
+    },
+    "new york": {
+      "type": "entity",
+      "properties": {}
+    },
+    "los angeles": {
+      "type": "entity",
+      "properties": {}
+    },
+    "chicago": {
+      "type": "entity",
+      "properties": {}
+    },
+    "mammal": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a cow": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a pig": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a horse": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a dolphin": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a bat": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a human": {
+      "type": "entity",
+      "properties": {}
+    },
+    "two legs": {
+      "type": "entity",
+      "properties": {}
+    },
+    "two arms": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a head": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a brain": {
+      "type": "entity",
+      "properties": {}
+    },
+    "two wings": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a beak": {
+      "type": "entity",
+      "properties": {}
+    },
+    "gills": {
+      "type": "entity",
+      "properties": {}
+    },
+    "fins": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a reptile": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a snake": {
+      "type": "entity",
+      "properties": {}
+    },
+    "reptile": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a lizard": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a turtle": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a crocodile": {
+      "type": "entity",
+      "properties": {}
+    },
+    "an insect": {
+      "type": "entity",
+      "properties": {}
+    },
+    "six legs": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a spider": {
+      "type": "entity",
+      "properties": {}
+    },
+    "eight legs": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a bee": {
+      "type": "entity",
+      "properties": {}
+    },
+    "insect": {
+      "type": "entity",
+      "properties": {}
+    },
+    "an ant": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a butterfly": {
+      "type": "entity",
+      "properties": {}
+    },
+    "arachnid": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a scorpion": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a fruit": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a vegetable": {
+      "type": "entity",
+      "properties": {}
+    },
+    "an apple": {
+      "type": "entity",
+      "properties": {}
+    },
+    "fruit": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a banana": {
+      "type": "entity",
+      "properties": {}
+    },
+    "an orange": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a strawberry": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a carrot": {
+      "type": "entity",
+      "properties": {}
+    },
+    "vegetable": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a potato": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a tomato": {
+      "type": "entity",
+      "properties": {}
+    },
+    "bread": {
+      "type": "entity",
+      "properties": {}
+    },
+    "cheese": {
+      "type": "entity",
+      "properties": {}
+    },
+    "yogurt": {
+      "type": "entity",
+      "properties": {}
+    },
+    "butter": {
+      "type": "entity",
+      "properties": {}
+    },
+    "cream": {
+      "type": "entity",
+      "properties": {}
+    },
+    "chocolate": {
+      "type": "entity",
+      "properties": {}
+    },
+    "coffee": {
+      "type": "entity",
+      "properties": {}
+    },
+    "drink": {
+      "type": "entity",
+      "properties": {}
+    },
+    "tea": {
+      "type": "entity",
+      "properties": {}
+    },
+    "juice": {
+      "type": "entity",
+      "properties": {}
+    },
+    "milk": {
+      "type": "entity",
+      "properties": {}
+    },
+    "an ocean": {
+      "type": "entity",
+      "properties": {}
+    },
+    "large": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a lake": {
+      "type": "entity",
+      "properties": {}
+    },
+    "small": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a hill": {
+      "type": "entity",
+      "properties": {}
+    },
+    "air": {
+      "type": "entity",
+      "properties": {}
+    },
+    "sun": {
+      "type": "entity",
+      "properties": {}
+    },
+    "in": {
+      "type": "entity",
+      "properties": {}
+    },
+    "moon": {
+      "type": "entity",
+      "properties": {}
+    },
+    "earth": {
+      "type": "entity",
+      "properties": {}
+    },
+    "planet": {
+      "type": "entity",
+      "properties": {}
+    },
+    "star": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a plane": {
+      "type": "entity",
+      "properties": {}
+    },
+    "an elephant": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a mouse": {
+      "type": "entity",
+      "properties": {}
+    },
+    "huge": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a square": {
+      "type": "entity",
+      "properties": {}
+    },
+    "four sides": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a triangle": {
+      "type": "entity",
+      "properties": {}
+    },
+    "three sides": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a rectangle": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a day": {
+      "type": "entity",
+      "properties": {}
+    },
+    "24 hours": {
+      "type": "entity",
+      "properties": {}
+    },
+    "an hour": {
+      "type": "entity",
+      "properties": {}
+    },
+    "60 minutes": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a minute": {
+      "type": "entity",
+      "properties": {}
+    },
+    "60 seconds": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a week": {
+      "type": "entity",
+      "properties": {}
+    },
+    "7 days": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a month": {
+      "type": "entity",
+      "properties": {}
+    },
+    "30 or 31 days": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a year": {
+      "type": "entity",
+      "properties": {}
+    },
+    "365 days": {
+      "type": "entity",
+      "properties": {}
+    },
+    "a leap year": {
+      "type": "entity",
+      "properties": {}
+    },
+    "366 days": {
+      "type": "entity",
+      "properties": {}
+    },
+    "spring": {
+      "type": "entity",
+      "properties": {}
+    },
+    "season": {
+      "type": "entity",
+      "properties": {}
+    },
+    "summer": {
+      "type": "entity",
+      "properties": {}
+    },
+    "autumn": {
+      "type": "entity",
+      "properties": {}
+    },
+    "winter": {
+      "type": "entity",
+      "properties": {}
+    },
+    "after": {
+      "type": "entity",
+      "properties": {}
+    }
+  },
+  "relationships": [
+    {
+      "subject": "a dog",
+      "predicate": "type",
+      "object": "animal",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.610627",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a cat",
+      "predicate": "type",
+      "object": "animal",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.610672",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a bird",
+      "predicate": "type",
+      "object": "animal",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.610691",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a fish",
+      "predicate": "type",
+      "object": "animal",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.610703",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a penguin",
+      "predicate": "type",
+      "object": "bird",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.610713",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a sparrow",
+      "predicate": "type",
+      "object": "bird",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.610723",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "an eagle",
+      "predicate": "type",
+      "object": "bird",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.610731",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "an ostrich",
+      "predicate": "type",
+      "object": "bird",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.610739",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a penguin",
+      "predicate": "can_fly",
+      "object": false,
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.611092",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "an ostrich",
+      "predicate": "can_fly",
+      "object": false,
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.611113",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a dog",
+      "predicate": "can_bark",
+      "object": true,
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.611126",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a cat",
+      "predicate": "can_meow",
+      "object": true,
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.611140",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a bird",
+      "predicate": "can_fly",
+      "object": true,
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.611151",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a fish",
+      "predicate": "can_swim",
+      "object": true,
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.611162",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a dog",
+      "predicate": "has",
+      "object": "fur",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.611332",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a cat",
+      "predicate": "has",
+      "object": "fur",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.611353",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a bird",
+      "predicate": "has",
+      "object": "feathers",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.611369",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a fish",
+      "predicate": "has",
+      "object": "scales",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.611385",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a penguin",
+      "predicate": "has",
+      "object": "feathers",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.611400",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a car",
+      "predicate": "type",
+      "object": "vehicle",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.611407",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a truck",
+      "predicate": "type",
+      "object": "vehicle",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.611415",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a bus",
+      "predicate": "type",
+      "object": "vehicle",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.611422",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a bicycle",
+      "predicate": "type",
+      "object": "vehicle",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.611430",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a motorcycle",
+      "predicate": "type",
+      "object": "vehicle",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.611437",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "an airplane",
+      "predicate": "type",
+      "object": "vehicle",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.611444",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a boat",
+      "predicate": "type",
+      "object": "vehicle",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.611451",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a car",
+      "predicate": "has",
+      "object": "wheels",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.611465",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a bicycle",
+      "predicate": "has",
+      "object": "wheels",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.611481",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a car",
+      "predicate": "has",
+      "object": "an engine",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.611495",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "bicycle",
+      "predicate": "has",
+      "object": "engine",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.618724",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a tree",
+      "predicate": "type",
+      "object": "plant",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.618761",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a flower",
+      "predicate": "type",
+      "object": "plant",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.618773",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a rose",
+      "predicate": "type",
+      "object": "flower",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.618782",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a daisy",
+      "predicate": "type",
+      "object": "flower",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.618791",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a tree",
+      "predicate": "has",
+      "object": "leaves",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.618809",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a tree",
+      "predicate": "has",
+      "object": "roots",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.618823",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a flower",
+      "predicate": "has",
+      "object": "petals",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.618843",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a dog",
+      "predicate": "lives_in",
+      "object": "a house",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.618863",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a cat",
+      "predicate": "lives_in",
+      "object": "a house",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.618881",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a bird",
+      "predicate": "lives_in",
+      "object": "a nest",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.618898",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a fish",
+      "predicate": "lives_in",
+      "object": "water",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.618915",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a penguin",
+      "predicate": "lives_in",
+      "object": "antarctica",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.618935",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a lion",
+      "predicate": "lives_in",
+      "object": "the savanna",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.618954",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a tiger",
+      "predicate": "lives_in",
+      "object": "the jungle",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.618972",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a whale",
+      "predicate": "lives_in",
+      "object": "the ocean",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.618990",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a shark",
+      "predicate": "lives_in",
+      "object": "the ocean",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.619010",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "cow",
+      "predicate": "lives_in",
+      "object": "on",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.623797",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "pig",
+      "predicate": "lives_in",
+      "object": "on",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.631145",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "chicken",
+      "predicate": "lives_in",
+      "object": "on",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.638695",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "fire",
+      "predicate": "causes",
+      "object": "heat",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.656551",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "rain",
+      "predicate": "causes",
+      "object": "wetness",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.656588",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "wind",
+      "predicate": "causes",
+      "object": "movement",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.656610",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a computer",
+      "predicate": "type",
+      "object": "machine",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.675859",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a phone",
+      "predicate": "type",
+      "object": "device",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.675879",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "wood",
+      "predicate": "make",
+      "object": "from",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.701729",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "paper",
+      "predicate": "make",
+      "object": "from",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.706132",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "glass",
+      "predicate": "make",
+      "object": "from",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.710487",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "doctor",
+      "predicate": "help",
+      "object": "people",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.731595",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "nurse",
+      "predicate": "help",
+      "object": "people",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.735933",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "farmer",
+      "predicate": "grow",
+      "object": "food",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.748574",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "chef",
+      "predicate": "cook",
+      "object": "food",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.753122",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "driver",
+      "predicate": "drive",
+      "object": "car",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.757714",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "pilot",
+      "predicate": "fly",
+      "object": "plane",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.762446",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "firefighter",
+      "predicate": "put",
+      "object": "fire",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.782337",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "president",
+      "predicate": "lead",
+      "object": "country",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.787154",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "king",
+      "predicate": "rule",
+      "object": "kingdom",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.792212",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "queen",
+      "predicate": "rule",
+      "object": "kingdom",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.796777",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "france",
+      "predicate": "type",
+      "object": "country",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805432",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "germany",
+      "predicate": "type",
+      "object": "country",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805457",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "japan",
+      "predicate": "type",
+      "object": "country",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805468",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "china",
+      "predicate": "type",
+      "object": "country",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805477",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "india",
+      "predicate": "type",
+      "object": "country",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805484",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "brazil",
+      "predicate": "type",
+      "object": "country",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805492",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "canada",
+      "predicate": "type",
+      "object": "country",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805499",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "mexico",
+      "predicate": "type",
+      "object": "country",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805510",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "australia",
+      "predicate": "type",
+      "object": "country",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805517",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "russia",
+      "predicate": "type",
+      "object": "country",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805524",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "london",
+      "predicate": "type",
+      "object": "city",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805531",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "paris",
+      "predicate": "type",
+      "object": "city",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805538",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "tokyo",
+      "predicate": "type",
+      "object": "city",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805545",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "beijing",
+      "predicate": "type",
+      "object": "city",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805552",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "new york",
+      "predicate": "type",
+      "object": "city",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805558",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "los angeles",
+      "predicate": "type",
+      "object": "city",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805565",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "chicago",
+      "predicate": "type",
+      "object": "city",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805571",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a dog",
+      "predicate": "type",
+      "object": "mammal",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805578",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a cat",
+      "predicate": "type",
+      "object": "mammal",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805587",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a cow",
+      "predicate": "type",
+      "object": "mammal",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805594",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a pig",
+      "predicate": "type",
+      "object": "mammal",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805601",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a horse",
+      "predicate": "type",
+      "object": "mammal",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805608",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a whale",
+      "predicate": "type",
+      "object": "mammal",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805614",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a dolphin",
+      "predicate": "type",
+      "object": "mammal",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805622",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a bat",
+      "predicate": "type",
+      "object": "mammal",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805629",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a human",
+      "predicate": "type",
+      "object": "mammal",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805635",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a human",
+      "predicate": "has",
+      "object": "two legs",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805653",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a human",
+      "predicate": "has",
+      "object": "two arms",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805668",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a human",
+      "predicate": "has",
+      "object": "a head",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805689",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a human",
+      "predicate": "has",
+      "object": "a brain",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805705",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a human",
+      "predicate": "can_think",
+      "object": true,
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805717",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a human",
+      "predicate": "can_speak",
+      "object": true,
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805729",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a human",
+      "predicate": "can_walk",
+      "object": true,
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805740",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a human",
+      "predicate": "can_run",
+      "object": true,
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805751",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a bird",
+      "predicate": "has",
+      "object": "two wings",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805765",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a bird",
+      "predicate": "has",
+      "object": "a beak",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805780",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a bird",
+      "predicate": "has",
+      "object": "feathers",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805795",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a fish",
+      "predicate": "has",
+      "object": "gills",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805809",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a fish",
+      "predicate": "has",
+      "object": "fins",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805823",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a fish",
+      "predicate": "has",
+      "object": "scales",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805836",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a reptile",
+      "predicate": "has",
+      "object": "scales",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805850",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a snake",
+      "predicate": "type",
+      "object": "reptile",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805857",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a lizard",
+      "predicate": "type",
+      "object": "reptile",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805865",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a turtle",
+      "predicate": "type",
+      "object": "reptile",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805872",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a crocodile",
+      "predicate": "type",
+      "object": "reptile",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805878",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "an insect",
+      "predicate": "has",
+      "object": "six legs",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805893",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a spider",
+      "predicate": "has",
+      "object": "eight legs",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805908",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a bee",
+      "predicate": "type",
+      "object": "insect",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805916",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "an ant",
+      "predicate": "type",
+      "object": "insect",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805924",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a butterfly",
+      "predicate": "type",
+      "object": "insect",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805932",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a spider",
+      "predicate": "type",
+      "object": "arachnid",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805940",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a scorpion",
+      "predicate": "type",
+      "object": "arachnid",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805949",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a fruit",
+      "predicate": "type",
+      "object": "food",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805956",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a vegetable",
+      "predicate": "type",
+      "object": "food",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805963",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "an apple",
+      "predicate": "type",
+      "object": "fruit",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805972",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a banana",
+      "predicate": "type",
+      "object": "fruit",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805978",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "an orange",
+      "predicate": "type",
+      "object": "fruit",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805985",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a strawberry",
+      "predicate": "type",
+      "object": "fruit",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805992",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a carrot",
+      "predicate": "type",
+      "object": "vegetable",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.805999",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a potato",
+      "predicate": "type",
+      "object": "vegetable",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.806005",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a tomato",
+      "predicate": "type",
+      "object": "fruit",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.806012",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "bread",
+      "predicate": "make",
+      "object": "from",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.810658",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "cheese",
+      "predicate": "make",
+      "object": "from",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.815068",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "yogurt",
+      "predicate": "make",
+      "object": "from",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.819332",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "butter",
+      "predicate": "make",
+      "object": "from",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.823546",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "cream",
+      "predicate": "make",
+      "object": "from",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.828070",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "chocolate",
+      "predicate": "make",
+      "object": "from",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.832628",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "coffee",
+      "predicate": "type",
+      "object": "drink",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.832664",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "tea",
+      "predicate": "type",
+      "object": "drink",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.832678",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "juice",
+      "predicate": "type",
+      "object": "drink",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.832690",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "water",
+      "predicate": "type",
+      "object": "drink",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.832701",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "milk",
+      "predicate": "type",
+      "object": "drink",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.832712",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "an ocean",
+      "predicate": "size",
+      "object": "large",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.841415",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a lake",
+      "predicate": "size",
+      "object": "small",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.841505",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a hill",
+      "predicate": "size",
+      "object": "small",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.846135",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "rain",
+      "predicate": "come",
+      "object": "from",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.855583",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "wind",
+      "predicate": "move",
+      "object": "air",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.864322",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "sun",
+      "predicate": "rise",
+      "object": "in",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.869218",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "moon",
+      "predicate": "orbit",
+      "object": "earth",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.878569",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "earth",
+      "predicate": "orbit",
+      "object": "sun",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.882692",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "planet",
+      "predicate": "orbit",
+      "object": "star",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.893326",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a car",
+      "predicate": "faster_than",
+      "object": "a bicycle",
+      "weight": 0.95,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.893453",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a plane",
+      "predicate": "faster_than",
+      "object": "a car",
+      "weight": 0.95,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.893549",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "an elephant",
+      "predicate": "size",
+      "object": "large",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.902191",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a mouse",
+      "predicate": "size",
+      "object": "small",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.902264",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a whale",
+      "predicate": "size",
+      "object": "huge",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.902328",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a square",
+      "predicate": "has",
+      "object": "four sides",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.941472",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a triangle",
+      "predicate": "has",
+      "object": "three sides",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.941510",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a rectangle",
+      "predicate": "has",
+      "object": "four sides",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.941538",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a day",
+      "predicate": "has",
+      "object": "24 hours",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.950257",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "an hour",
+      "predicate": "has",
+      "object": "60 minutes",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.950287",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a minute",
+      "predicate": "has",
+      "object": "60 seconds",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.950305",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a week",
+      "predicate": "has",
+      "object": "7 days",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.950321",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a month",
+      "predicate": "has",
+      "object": "30 or 31 days",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.950338",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a year",
+      "predicate": "has",
+      "object": "365 days",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.950352",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "a leap year",
+      "predicate": "has",
+      "object": "366 days",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.950368",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "spring",
+      "predicate": "type",
+      "object": "season",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.950375",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "summer",
+      "predicate": "type",
+      "object": "season",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.950382",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "autumn",
+      "predicate": "type",
+      "object": "season",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.950389",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "winter",
+      "predicate": "type",
+      "object": "season",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.950396",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "spring",
+      "predicate": "come",
+      "object": "after",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.954630",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "summer",
+      "predicate": "come",
+      "object": "after",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.958708",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "autumn",
+      "predicate": "come",
+      "object": "after",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.962755",
+      "derived": false,
+      "parent_facts": []
+    },
+    {
+      "subject": "winter",
+      "predicate": "come",
+      "object": "after",
+      "weight": 1.0,
+      "source": "user",
+      "timestamp": "2026-03-10T10:00:16.967505",
+      "derived": false,
+      "parent_facts": []
+    }
+  ],
+  "exceptions": {},
+  "experiences": []
+}

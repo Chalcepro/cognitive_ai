@@ -1,0 +1,4 @@
+﻿pypy3.11-v7.3.20-win64/
+data/knowledge.json
+*.pyc
+__pycache__/

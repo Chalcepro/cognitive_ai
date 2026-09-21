@@ -1,19 +1,17 @@
 import json
-from typing import Dict, List, Any, Optional, Set
+from typing import Dict, List, Any, Optional
 from datetime import datetime
 
 class Node:
-    """Represents a concept or entity in the knowledge graph."""
     def __init__(self, name: str, node_type: str = "entity"):
         self.name = name
-        self.node_type = node_type  # "class" or "entity"
-        self.properties: Dict[str, Any] = {}  # For fast lookup (optional)
+        self.node_type = node_type
+        self.properties: Dict[str, Any] = {}
 
     def __repr__(self):
         return f"Node({self.name}, {self.node_type})"
 
 class Relationship:
-    """Represents a weighted fact between two nodes."""
     def __init__(self, subject: str, predicate: str, object: Any, weight: float,
                  source: str = "user", timestamp: Optional[str] = None):
         self.subject = subject
@@ -22,8 +20,8 @@ class Relationship:
         self.weight = weight
         self.source = source
         self.timestamp = timestamp or datetime.now().isoformat()
-        self.derived = False          # Will be set if inferred
-        self.parent_facts: List[str] = []  # IDs of facts that derived this
+        self.derived = False
+        self.parent_facts: List[str] = []
 
     def to_dict(self):
         return {
@@ -50,10 +48,9 @@ class Relationship:
 
 class KnowledgeGraph:
     def __init__(self):
-        self.nodes: Dict[str, Node] = {}          # name -> Node
+        self.nodes: Dict[str, Node] = {}
         self.relationships: List[Relationship] = []
-        self.exceptions: Dict[str, Dict[str, Any]] = {}  # subject -> {predicate: object}
-        # For quick access: index by (subject, predicate)
+        self.exceptions: Dict[str, Dict[str, Any]] = {}
         self._index: Dict[tuple, List[Relationship]] = {}
 
     def add_node(self, name: str, node_type: str = "entity") -> Node:
@@ -62,8 +59,7 @@ class KnowledgeGraph:
         return self.nodes[name]
 
     def add_relationship(self, rel: Relationship):
-        # Add nodes if they don't exist (subject and object if string)
-        self.add_node(rel.subject, "entity")  # will be corrected if class exists
+        self.add_node(rel.subject, "entity")
         if isinstance(rel.object, str):
             self.add_node(rel.object, "entity")
         self.relationships.append(rel)
@@ -73,7 +69,6 @@ class KnowledgeGraph:
         self._index[key].append(rel)
 
     def get_relationships(self, subject: str, predicate: Optional[str] = None) -> List[Relationship]:
-        """Return all relationships for a given subject and optional predicate."""
         if predicate:
             return self._index.get((subject, predicate), [])
         else:
@@ -86,13 +81,11 @@ class KnowledgeGraph:
             self._index[key].remove(rel)
 
     def set_exception(self, subject: str, predicate: str, object: Any):
-        """Store an exception for a specific subject-predicate pair."""
         if subject not in self.exceptions:
             self.exceptions[subject] = {}
         self.exceptions[subject][predicate] = object
 
     def get_exception(self, subject: str, predicate: str) -> Optional[Any]:
-        """Return exception object if exists, else None."""
         return self.exceptions.get(subject, {}).get(predicate)
 
     def clear_exception(self, subject: str, predicate: str):
@@ -117,7 +110,6 @@ class KnowledgeGraph:
             node.properties = ndata.get("properties", {})
             kg.nodes[name] = node
         kg.relationships = [Relationship.from_dict(r) for r in data.get("relationships", [])]
-        # rebuild index
         for r in kg.relationships:
             key = (r.subject, r.predicate)
             kg._index.setdefault(key, []).append(r)
